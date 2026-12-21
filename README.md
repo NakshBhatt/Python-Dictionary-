@@ -1,1 +1,2 @@
 # Python-Dictionary-
+The file app1.py contains the code to run the program, while data.json contains all the words and definitions. Both files need to be downloaded in order for the program to run. When the program is successfully compiled, it will prompt the user to enter a word in the terminal. Afterwards, the program will give a brief meaning of the word. The code was written by following a tutorial on stackskills.com
